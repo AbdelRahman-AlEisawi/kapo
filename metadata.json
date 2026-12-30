@@ -1,0 +1,6 @@
+{
+  "name": "حرب البحار",
+  "description": "لعبة معركة بحرية ثلاثية الأبعاد بطابع تكتيكي، اجمع صناديق الإمداد وأجب عن الأسئلة لتتسلح وتغرق سفن الأعداء داخل المنطقة الآمنة.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
